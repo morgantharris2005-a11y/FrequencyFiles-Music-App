@@ -1,0 +1,4 @@
+/* Opening paragraphs match the body text below them (were 21px medium) */
+.detail-layout>div>.standfirst{margin:15px 0 0;font-size:16px;font-weight:400;line-height:1.7}
+.article-grid>div>.standfirst{margin-bottom:22px;font-size:15px;font-weight:400;line-height:1.8}
+

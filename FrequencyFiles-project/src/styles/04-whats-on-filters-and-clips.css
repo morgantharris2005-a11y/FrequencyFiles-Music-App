@@ -1,0 +1,41 @@
+/* Matches your sound */
+.match-badge{display:inline-block;margin-bottom:8px;padding:4px 8px;color:#454d43;background:#f87525;border:1.5px solid #454d43;letter-spacing:.1em;text-transform:uppercase;font:700 10px/1 DM Sans,sans-serif}
+.match-note{display:grid;gap:4px;margin-bottom:16px;padding:14px;background:#f87525;border:1.5px solid #454d43;color:#454d43;font-size:14px;line-height:1.45}
+.match-note b{letter-spacing:.1em;text-transform:uppercase;font:700 11px/1.2 DM Sans,sans-serif}
+.sort-note{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:-6px;margin-bottom:18px;font-size:13px}
+.sound-prompt{display:grid;gap:8px;margin-bottom:22px;padding:14px;font-size:14px;line-height:1.45;border:1.5px dashed #454d43}
+.sound-prompt .text-link,.sort-note .text-link,.filter-count .text-link{justify-self:start;cursor:pointer}
+.filter-count{margin-bottom:30px;font-size:13px}
+
+/* Date and price filters: real selects styled like the sound chips */
+.filters select{flex:none;min-height:36px;padding:9px 30px 9px 14px;cursor:pointer;white-space:nowrap;color:#454d43;border:1px solid #454d43;border-radius:0;appearance:none;-webkit-appearance:none;font:600 11px/1.2 DM Sans,sans-serif;
+  background:linear-gradient(45deg,transparent 50%,#454d43 50%) calc(100% - 15px) 50%/5px 5px no-repeat,linear-gradient(135deg,#454d43 50%,transparent 50%) calc(100% - 10px) 50%/5px 5px no-repeat transparent}
+.filters select.active{background-color:#f87525}
+.filters select:focus-visible,.filters button:focus-visible{outline:3px solid #f87525;outline-offset:2px}
+.events-list .empty-state{width:100%}
+
+/* Sound clips */
+.clip-intro{margin-top:14px;color:#fffdf8;font-size:14px;opacity:.85}
+.clip-note{margin-top:14px;color:#fffdf8;font-size:12px;line-height:1.5;opacity:.7}
+.clip-button{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;min-height:46px;margin-top:16px;padding:0 14px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;background:none;border:1.5px solid currentColor;letter-spacing:.06em;text-transform:uppercase;font:700 12px/1.2 DM Sans,sans-serif;transition:background .2s}
+.clip-button:hover{background:#ffffff14}
+.clip-button.on-light{margin-top:20px;color:#454d43;border-color:#454d43}
+.clip-button.on-light:hover{background:#e2e7e3}
+.clip-icon{color:#f87525;font-size:13px;line-height:1}
+.clip-time{font-variant-numeric:tabular-nums;white-space:nowrap;opacity:.8}
+.clip-progress{position:absolute;left:0;right:0;bottom:0;height:3px}
+.clip-progress i{display:block;width:0;height:100%;background:#f87525}
+.clip-button.playing{color:#454d43;background:#f87525;border-color:#454d43}
+.clip-button.playing .clip-icon{color:#454d43}
+.clip-button.playing .clip-progress i{background:#454d43}
+.clip-button:focus-visible{outline:3px solid #f87525;outline-offset:2px}
+.sound-wave.playing i{animation:ff-eq .5s ease-in-out infinite alternate;transform-origin:center}
+.sound-wave.playing i:nth-child(2n){animation-duration:.38s}
+.sound-wave.playing i:nth-child(3n){animation-duration:.62s;animation-delay:-.2s}
+.sound-wave.playing i:nth-child(5n){animation-duration:.44s;animation-delay:-.1s}
+@keyframes ff-eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.clip-button.playing,.clip-button.playing:hover{color:#454d43;background:#f87525;border-color:#454d43}
+.filters{flex-wrap:wrap;overflow-x:visible}
+/* Date and price always sit together on their own row */
+.filters .filter-selects{display:flex;flex:0 0 100%;flex-wrap:wrap;gap:inherit}
+

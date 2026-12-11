@@ -1,0 +1,6 @@
+/* "No jargon / House, decoded." — the design's .invert class collided with a utility that applies filter:invert(), painting the white text black */
+.section-title.invert{filter:none;color:#fff}
+
+/* On phones the shell clipped with overflow:hidden, which stopped sticky elements (top bar, timeline scroller) from sticking */
+@media (width<560px){.app-shell{overflow-x:clip;overflow-y:visible}}
+

@@ -1,0 +1,3 @@
+/* links inside a sentence on the Terms page sit inline, with no gap */
+.set-terms p .text-link{display:inline!important;margin:0!important;padding:0;vertical-align:baseline;line-height:inherit;font:inherit;text-transform:none;letter-spacing:0;border:0;border-bottom:1px solid currentColor}
+

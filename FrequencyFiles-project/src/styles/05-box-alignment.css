@@ -1,0 +1,15 @@
+/* ---- Box alignment: every box sits on the page edge and its text starts 20px in from the box's outer edge (border included) ---- */
+:root{--box-in:20px}
+.demo-notice,.demo-banner,.match-note,.sound-prompt,.fact-box,.why-card,.saved-item,.set-profile,.set-past,.set-danger,.set-cal{padding:18px calc(var(--box-in) - 1.5px)}
+.mini-fact,.essential-track,.ticket-panel{padding:18px var(--box-in)}
+.start-card{padding:20px calc(var(--box-in) - 2px)}          /* sits inside the 2px start-grid frame */
+.decoder-grid>div{padding:20px calc(var(--box-in) - 1px)}    /* sits inside the 1px decoder frame */
+.going-panel{padding-left:var(--box-in);padding-right:var(--box-in)}
+.fact-box{transform:none}                                     /* was tilted 1°, which can't line up */
+.clip-button{padding:0 calc(var(--box-in) - 1.5px)}
+.article-grid aside>.save-button{margin-left:-10px}
+.continue-panel>p{margin:10px 0 18px;font-size:15px;line-height:1.5}
+.set-past-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:14px}
+.set-past-actions .set-pill{margin-top:0}
+.set-past-actions .text-link{cursor:pointer}
+

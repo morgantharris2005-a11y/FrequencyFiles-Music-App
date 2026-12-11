@@ -1,0 +1,4 @@
+/* timeline scroller lives in a track the exact height of the timeline, so it stops at the last chapter */
+.tl-track{position:absolute;top:0;bottom:0;left:0;width:0;z-index:5}
+.tl-track .tl-rail{margin-left:-1px}
+

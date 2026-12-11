@@ -1,0 +1,13 @@
+/* Listen header: full-width record under the heading, cropped along the bottom; touch it to scratch */
+.listen-head.content-wrap{width:100%;min-height:0;padding:70px 20px 0}
+.record-stage{position:relative;width:calc(100% + 40px);aspect-ratio:1;margin:30px -20px -31cqi;cursor:grab;touch-action:pan-y;outline:none;
+  -webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;transform:rotate(var(--scratch-angle,0rad))}
+.record-stage .head-record{position:absolute;inset:0;width:100%;height:100%;box-shadow:0 -6px 24px #0000001f}
+.record-stage .head-record:before{width:34%;height:34%}
+.record-stage .head-record span{font-size:clamp(14px,4.4cqi,20px);pointer-events:none}
+.record-stage.held{cursor:grabbing}
+.record-stage.held .head-record{animation-play-state:paused}
+.record-stage:focus-visible .head-record{outline:3px solid #f87525;outline-offset:4px}
+.record-stage.wiggle{animation:ff-wiggle .5s ease-in-out}
+@keyframes ff-wiggle{0%,100%{transform:rotate(var(--scratch-angle,0rad))}22%{transform:rotate(calc(var(--scratch-angle,0rad) + 16deg))}48%{transform:rotate(calc(var(--scratch-angle,0rad) - 6deg))}72%{transform:rotate(calc(var(--scratch-angle,0rad) + 12deg))}}
+

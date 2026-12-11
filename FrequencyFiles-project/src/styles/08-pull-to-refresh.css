@@ -1,0 +1,13 @@
+/* Pull to refresh: a small vinyl that turns as you pull and spins while refreshing */
+html,body{overscroll-behavior-y:none}
+.app-shell{overscroll-behavior-y:contain}
+.ptr{position:relative;z-index:40;height:0;pointer-events:none;opacity:0}
+.ptr-box{position:absolute;top:-56px;left:50%;display:grid;justify-items:center;gap:6px;transform:translateX(-50%)}
+.ptr-vinyl{width:40px;height:40px;border-radius:50%;box-shadow:0 3px 8px #00000033;
+  background:radial-gradient(circle,#fffdf8 0 5%,#f87525 6% 30%,#303630 31% 33%,transparent 34%),
+    conic-gradient(from 20deg,transparent 0 40deg,#ffffff38 55deg,transparent 70deg 220deg,#ffffff24 235deg,transparent 250deg),
+    repeating-radial-gradient(circle,#303630 0 1.5px,#454d43 1.5px 3px)}
+.ptr.spinning .ptr-vinyl{animation:ff-ptr-spin .7s linear infinite}
+@keyframes ff-ptr-spin{to{transform:rotate(360deg)}}
+.ptr-label{white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:#454d43;font:700 10px/1 DM Sans,sans-serif}
+body.ptr-dragging,body.ptr-dragging *{user-select:none!important;-webkit-user-select:none!important;cursor:grabbing!important}

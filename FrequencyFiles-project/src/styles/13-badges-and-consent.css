@@ -1,0 +1,23 @@
+/* Age labels + featured listing */
+.badge-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px}
+.badge-row:empty{display:none}
+.badge-row .match-badge{margin-bottom:0}
+.age-badge{display:inline-grid;place-items:center;min-width:36px;height:22px;padding:0 6px;color:#454d43;background:#fffdf8;border:1.5px solid #454d43;font:700 12px/1 Oswald,sans-serif;letter-spacing:.02em}
+.feat-badge{display:inline-flex;align-items:center;height:22px;padding:0 8px;color:#f87525;background:#454d43;border:1.5px solid #454d43;letter-spacing:.1em;text-transform:uppercase;font:700 10px/1 DM Sans,sans-serif}
+.event-card.is-featured{outline:3px solid #f87525;outline-offset:-3px}
+.featured-note{margin:6px 0 2px;font-size:12px!important;line-height:1.4;font-style:italic;opacity:.85}
+.ticket-panel .badge-row{margin:14px 0 6px}
+.ticket-panel .featured-note{margin-bottom:10px}
+
+/* Cookie & consent banner: sits just above the bottom bar */
+.consent{position:fixed;z-index:70;left:0;right:0;bottom:74px;display:grid;gap:10px;padding:16px 20px 18px;color:#454d43;background:#fffdf8;border-top:2px solid #454d43;box-shadow:0 -8px 24px #0000001f}
+.consent h2{text-transform:uppercase;font:700 22px/1 Oswald,sans-serif}
+.consent p{font-size:13px;line-height:1.5}
+.consent p+p{margin-top:6px}
+.consent-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.consent-actions .button{min-width:112px;min-height:44px;justify-content:center}
+.consent-actions .text-link{cursor:pointer}
+@media (width>=560px){.consent{left:50%;right:auto;width:min(418px,calc(100vw - 60px));transform:translateX(-50%);bottom:calc(var(--phone-frame-edge) + 6px + 74px)}}
+.ff-previews-off p{font-weight:600}
+.set-terms .text-link{display:inline;padding:0;font:inherit;text-transform:none;letter-spacing:0;cursor:pointer}
+.app-shell.has-consent{padding-bottom:calc(74px + var(--consent-h,320px) + 12px)}

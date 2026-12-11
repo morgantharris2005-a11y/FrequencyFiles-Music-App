@@ -1,0 +1,108 @@
+{
+  "_note": "Build order. The JS files are parts of one app (a single closure), joined in this order by scripts/build.mjs.",
+  "js": [
+    "00-app-start.js",
+    "data/content.js",
+    "core/state-and-routing.js",
+    "core/actions.js",
+    "ui/components.js",
+    "pages/story-detail.js",
+    "pages/event-detail.js",
+    "features/turntable-logo.js",
+    "pages/home.js",
+    "pages/history.js",
+    "pages/listen.js",
+    "pages/whats-on.js",
+    "pages/saved.js",
+    "ui/consent-banner-and-whos-going.js",
+    "pages/settings.js",
+    "pages/settings-safety-privacy.js",
+    "features/history-timeline-scrubber.js",
+    "features/sound-clips.js",
+    "features/vinyl-scratch.js",
+    "features/pull-to-refresh.js",
+    "features/listen-artists-and-trails.js",
+    "services/shared-counts.js",
+    "pages/insights.js",
+    "core/render.js",
+    "core/events-and-start.js"
+  ],
+  "css": [
+    "00-design.css",
+    "01-settings-pages.css",
+    "02-design-fixes.css",
+    "03-history-timeline.css",
+    "04-whats-on-filters-and-clips.css",
+    "05-box-alignment.css",
+    "06-listen-header.css",
+    "07-typography.css",
+    "08-pull-to-refresh.css",
+    "09-history-timeline-track.css",
+    "10-documentary.css",
+    "11-safety-privacy.css",
+    "12-shared-counts-insights.css",
+    "13-badges-and-consent.css",
+    "14-terms.css",
+    "15-turntable-logo.css",
+    "16-listen-page.css"
+  ],
+  "fonts": [
+    {
+      "family": "Oswald",
+      "file": "oswald-latin-wght-normal.woff2",
+      "weight": "200 700"
+    },
+    {
+      "family": "DM Sans",
+      "file": "dm-sans-latin-wght-normal.woff2",
+      "weight": "100 1000"
+    },
+    {
+      "family": "Archivo Black",
+      "file": "archivo-black-latin-400-normal.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Anton",
+      "file": "anton-latin-400-normal.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Inter",
+      "file": "inter-latin-wght-normal.woff2",
+      "weight": "100 900"
+    }
+  ],
+  "images": [
+    [
+      "crowd",
+      "crowd.jpg"
+    ],
+    [
+      "doors",
+      "doors.jpg"
+    ],
+    [
+      "stage",
+      "stage.jpg"
+    ],
+    [
+      "logoBase",
+      "logo-turntable.webp"
+    ],
+    [
+      "logoArm",
+      "logo-tonearm.webp"
+    ]
+  ],
+  "audio": [
+    [
+      "tag",
+      "dad-voice-note.mp3"
+    ],
+    [
+      "loop",
+      "documentary-music-loop.mp3"
+    ]
+  ]
+}
